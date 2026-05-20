@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./style2.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Frontend Mentor | E-commerce product page</title>
+  </head>
+  <body>
+    <header>
+      <button id="hamburger">
+        <img src="images/icon-menu.svg" alt="Menu">
+        <img class="hidden" src="images/icon-close.svg" alt="Close Menu">
+      </button>
+      <img id="logo" src="./images/logo.svg" alt="Sneaker Company Logo">
+      <nav>
+        <a href="#">Collections</a>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+      <div id="darker" class="hidden"></div>
+      <div id="profile">
+        <img id="cart-icon" src="./images/icon-cart.svg" alt="Cart Icon">
+        <div id="cart" class="hidden">
+          <h3>Cart</h3>
+          <div id="cart-content">
+            <div id="cart-empty">
+              <p>Your cart is empty.</p>
+            </div>
+            <div id="cart-filed">
+              <div id="product-previev">
+                <img id="cart-previev" src="images/image-product-1-thumbnail.jpg">
+                <p id="cart-name">Fall Limited Edition Sneakers</p>
+                <p id="cart-price">$125.00 x <span id="cart-count">0</span> <span id="cart-price-multiplied">$0</span></p>
+                <button id="bttn-cart-bin"><img id="icon-bin" src="images/icon-delete.svg"></button>
+              </div>
+              <button id="cart-checkout">Checkout</button>
+            </div>
+          </div>
+        </div>
+        <img id="avatar" src="./images/image-avatar.png" alt="Avatar Icon">
+      </div>
+    </header>
+
+    <div id="lightbox">
+      <div id="lightbox-content">
+        <button id="lightbox-quit">
+          <img src="images/icon-close.svg">
+        </button>
+        <div id="lightbox-main">
+          <button id="previous">
+            <img src="images/icon-previous.svg">
+          </button>
+          <img id="lightbox-main-img" src="images/image-product-1.jpg">
+          <button id="next">
+            <img src="images/icon-next.svg">
+          </button>
+        </div>
+        <div id="lightbox-thumbnails">
+          <label id="lightbox-thumbnail-1">
+            <input type="radio" name="lightbox-thumbnail" class="lightbox-thumbnail" value="1" checked>
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-1-thumbnail.jpg" alt="Thumbnail 1">
+            </div>
+          </label>
+          <label id="lightbox-thumbnail-2">
+            <input type="radio" name="lightbox-thumbnail" class="lightbox-thumbnail" value="2">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-2-thumbnail.jpg" alt="Thumbnail 2">
+            </div>
+          </label>
+          <label id="lightbox-thumbnail-3">
+            <input type="radio" name="lightbox-thumbnail" class="lightbox-thumbnail" value="3">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-3-thumbnail.jpg" alt="Thumbnail 3">
+            </div>
+          </label>
+          <label id="lightbox-thumbnail-4">
+            <input type="radio" name="lightbox-thumbnail" class="lightbox-thumbnail" value="4">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-4-thumbnail.jpg" alt="Thumbnail 4">
+            </div>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section id="images">
+        <img id="main-img" src="images/image-product-1.jpg" alt="Main Product Image">
+        <div id="thumbnails">
+          <label id="thumbnail-1">
+            <input type="radio" name="thumbnail" class="thumbnail" value="1" checked>
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-1-thumbnail.jpg" alt="Thumbnail 1">
+            </div>
+          </label>
+          <label id="thumbnail-2">
+            <input type="radio" name="thumbnail" id="thumbnail-2" class="thumbnail" value="2">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-2-thumbnail.jpg" alt="Thumbnail 2">
+            </div>
+          </label>
+          <label id="thumbnail-3">
+            <input type="radio" name="thumbnail" id="thumbnail-3" class="thumbnail" value="3">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-3-thumbnail.jpg" alt="Thumbnail 3">
+            </div>
+          </label>
+          <label id="thumbnail-4">
+            <input type="radio" name="thumbnail" id="thumbnail-4" class="thumbnail" value="4">
+            <div class="thumbnail-border">
+              <img class="thumbnail-img" src="images/image-product-4-thumbnail.jpg" alt="Thumbnail 4">
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <section id="product-info">
+        <h1>SNEAKER COMPANY</h1>
+        <h2>Fall Limited Edition Sneakers</h2>
+        <p>These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+
+        <div id="pricing">
+          <p>$125.00</p>
+          <span>50%</span>
+          <p>$250.00</p>
+        </div>
+
+        <div id="cart-operations">
+          <div id="quantity">
+            <button id="decrease"><img src="./images/icon-minus.svg" alt="Minus Icon"></button>
+            <span id="count">0</span>
+            <button id="increase"><img src="./images/icon-plus.svg" alt="Plus Icon"></button>
+          </div>
+          <button id="add-to-cart">
+            <img src="./images/icon-cart.svg" alt="Cart Icon">
+            <p>Add to Cart</p>
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script src="./hamburgerScript.js"></script>
+  </body>
+</html>
