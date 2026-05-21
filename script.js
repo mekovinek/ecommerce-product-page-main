@@ -57,7 +57,7 @@ function reloadCart(){
         empty.style.display = "none";
     }else{
         filed.style.display = "none";
-        empty.style.display = "block";
+        empty.style.display = "flex";
     }
 
     document.getElementById("cart-count").textContent = cartCount;
